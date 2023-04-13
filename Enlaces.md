@@ -1,0 +1,16 @@
+- https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Advanced_techniques#playing_the_audio_in_time
+- https://surikov.github.io/midi-sounds-react-examples/examples/midi-sounds-example6/build/
+- https://tonejs.github.io/docs/14.7.77/Loop.html
+- https://www.w3schools.com/howto/howto_js_rangeslider.asp
+- https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API
+- https://developer.mozilla.org/en-US/docs/Web/API/AudioWorkletNode/parameters
+- https://tonejs.github.io/
+- https://codemirror.net/examples/lang-package/
+- https://codemirror.net/docs/guide/
+- https://developer.mozilla.org/en-US/docs/Web/API/AudioWorkletProcessor
+- https://parceljs.org/getting-started/webapp/
+- https://hackernoon.com/implementing-audioworklets-with-react-8a80a470474
+- https://stackoverflow.com/questions/49972336/audioworklet-error-domexception-the-user-aborted-a-request
+- https://stackoverflow.com/questions/64713341/how-do-i-include-asset-files-with-parcel-js
+- https://www.freecodecamp.org/espanol/news/gitignore-explicado-que-es-y-como-agregar-a-tu-repositorio/
+- https://developer.mozilla.org/en-US/docs/Web/JavaScript
